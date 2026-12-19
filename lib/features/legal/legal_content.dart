@@ -3,8 +3,7 @@
 /// file, so they can never disagree.
 library;
 
-const kSupportEmail = 'officiallsatyammishra@gmail.com';
-const kPrivacyEmail = 'jaanzunair48@gmail.com';
+const kSupportEmail = 'jaanzunair48@gmail.com';
 const kLegalUpdated = '20 December 2026';
 const kAndroidPackage = 'com.playvault.offlinegames';
 
@@ -96,7 +95,7 @@ const privacyPolicy = LegalDoc(
     ]),
     LegalSection('9. Contact', [
       'If you have any questions about this privacy policy, contact us at '
-          '$kSupportEmail or $kPrivacyEmail.',
+          '$kSupportEmail.',
     ]),
   ],
 );

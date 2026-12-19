@@ -96,7 +96,7 @@ void main() {
           )
           .first,
     );
-    expect(find.textContaining('officiallsatyammishra'), findsOneWidget);
+    expect(find.textContaining('jaanzunair48'), findsOneWidget);
     await tester.pageBack();
     await tester.pumpAndSettle();
 

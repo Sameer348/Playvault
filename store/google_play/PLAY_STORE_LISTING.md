@@ -10,7 +10,7 @@
 | Tags | Puzzle, Board, Card, Word, Casual, Offline |
 | Contains ads | **No** |
 | In-app purchases | **No** |
-| Contact email | officiallsatyammishra@gmail.com |
+| Contact email | jaanzunair48@gmail.com |
 | Privacy policy URL | Host `privacy_policy.html` (e.g. GitHub Pages) and paste its URL |
 
 ## Short description (80 max)
