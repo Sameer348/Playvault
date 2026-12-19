@@ -1,0 +1,27 @@
+name: offline_games_platform
+description: "Playvault: 27 classic offline games in one app. No ads, no login, no internet."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  flame: ^1.38.2
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.5.6
+  flame_forge2d: ^0.20.0
+  audioplayers: ^6.8.1
+
+dev_dependencies:
+  flame_test: ^2.3.1
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/games/prism_pour/levels.json
+    - assets/audio/
