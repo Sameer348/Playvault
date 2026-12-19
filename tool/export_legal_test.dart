@@ -16,7 +16,11 @@ String _page(LegalDoc doc, String iconData) {
   for (final s in doc.sections) {
     if (s.heading.isNotEmpty) b.writeln('<h2>${_esc(s.heading)}</h2>');
     for (final p in s.paragraphs) {
-      b.writeln('<p>${_esc(p).replaceAll(_esc(kSupportEmail), '<a href="mailto:$kSupportEmail">$kSupportEmail</a>')}</p>');
+      var html = _esc(p);
+      for (final e in [kSupportEmail, kPrivacyEmail]) {
+        html = html.replaceAll(_esc(e), '<a href="mailto:$e">$e</a>');
+      }
+      b.writeln('<p>$html</p>');
     }
     if (s.bullets.isNotEmpty) {
       b.writeln('<ul>');

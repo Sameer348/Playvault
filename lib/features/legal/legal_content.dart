@@ -4,7 +4,8 @@
 library;
 
 const kSupportEmail = 'officiallsatyammishra@gmail.com';
-const kLegalUpdated = '18 December 2026';
+const kPrivacyEmail = 'jaanzunair48@gmail.com';
+const kLegalUpdated = '20 December 2026';
 const kAndroidPackage = 'com.playvault.offlinegames';
 
 class LegalSection {
@@ -95,7 +96,7 @@ const privacyPolicy = LegalDoc(
     ]),
     LegalSection('9. Contact', [
       'If you have any questions about this privacy policy, contact us at '
-          '$kSupportEmail.',
+          '$kSupportEmail or $kPrivacyEmail.',
     ]),
   ],
 );
